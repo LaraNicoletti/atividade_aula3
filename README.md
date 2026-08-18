@@ -8,7 +8,7 @@ Curso/Turma:
 DEV, 1IG-DS.
 
 Objetivo do projeto:
-pesquisar e selecionar 2 sites com as seguintes características: 
+pesquisar e selecionar 2 sites com as seguintes características: <br>
 Exemplo BOM: Um site que siga as boas práticas de harmonia, contraste, hierarquia tipográfica e paleta de cores. 
 Exemplo RUIM: Um site que NÃO atenda às normas de design/UX, com contraste ruim, fontes ilegíveis ou poluição visual.
 
