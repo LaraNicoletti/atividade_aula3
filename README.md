@@ -1,2 +1,4 @@
 # atividade_aula3
-Atividade sobre design e organização de sites.
+Atividade sobre design, tipografia e organização de sites.
+
+
